@@ -79,6 +79,33 @@ body {
      animation-direction:normal;
 }
 
+.dingdong {
+    width: 100%;
+    overflow-x: auto;
+    padding: 20px 0;
+    scroll-behavior: smooth;
+}
+
+.dingdong-dong {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    padding: 5px 5px;
+}
+
+.dingdong-dong img {
+    width: auto;
+    height: 450px;
+    object-fit: contain;
+    border-radius: 12px;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+}
+
+.dingdong{
+    scroll-snap-type: x mandatory;
+}
+
 @keyframes move {
      100% {background-position:initial;
      }
